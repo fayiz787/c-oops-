@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+class Calculator {
+private:
+    double num1, num2;
+
+public:
+    Calculator(double a, double b) {
+        num1 = a;
+        num2 = b;
+    }
+
+    double calculate() {
+        return num1 + num2;
+    }
+};
+
+int main() {
+    Calculator calc(5.5, 3.2);
+    cout << "Sum: " << calc.calculate() << endl;
+    return 0;
+}

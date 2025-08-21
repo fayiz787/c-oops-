@@ -1,0 +1,34 @@
+#include <iostream>
+using namespace std;
+
+class Student {
+private:
+    int rollNo;
+    int marks;
+
+public:
+    Student(int r, int m) {
+        rollNo = r;
+        marks = m;
+    }
+
+    void display() {
+        cout << "Roll No: " << rollNo << ", Marks: " << marks << endl;
+    }
+};
+
+int main() {
+    Student students[] = {
+        Student(1, 85),
+        Student(2, 90),
+        Student(3, 78)
+    };
+
+    int n = sizeof(students) / sizeof(students[0]);
+
+    for (int i = 0; i < n; i++) {
+        students[i].display();
+    }
+
+    return 0;
+}

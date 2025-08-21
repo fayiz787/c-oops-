@@ -1,0 +1,26 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Car {
+private:
+    string brand;
+    double price;
+
+public:
+    Car(string b, double p) {
+        brand = b;
+        price = p;
+    }
+
+    void display() {
+        cout << "Brand: " << brand << endl;
+        cout << "Price: $" << price << endl;
+    }
+};
+
+int main() {
+    Car car1("Toyota", 25000);
+    car1.display();
+    return 0;
+}

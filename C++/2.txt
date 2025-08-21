@@ -1,0 +1,56 @@
+#include <iostream>
+using namespace std;
+
+class Rectangle {
+private:
+    int length, breadth;
+
+public:
+    Rectangle(int a, int b) {
+        length = a;
+        breadth = b;
+    }
+
+    int area() {
+        return length * breadth;
+    }
+};
+
+class Box {
+private:
+    int length, width, height;
+
+public:
+    Box() {
+        length = width = height = 1;
+    }
+
+    Box(int side) {
+        length = width = height = side;
+    }
+
+    Box(int l, int w, int h) {
+        length = l;
+        width = w;
+        height = h;
+    }
+
+    int volume() {
+        return length * width * height;
+    }
+};
+
+int main() {
+    Rectangle rect(5, 3);
+    cout << "Area of Rectangle: " << rect.area() << endl;
+
+    Box box1;
+    Box box2(4);
+    Box box3(2, 3, 4);
+
+    cout << "Volume of box1 (default): " << box1.volume() << endl;
+    cout << "Volume of box2 (cube): " << box2.volume() << endl;
+    cout << "Volume of box3 (custom): " << box3.volume() << endl;
+
+    return 0;
+}

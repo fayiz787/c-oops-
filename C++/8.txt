@@ -1,0 +1,26 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Employee {
+private:
+    string name;
+    double salary;
+
+public:
+    Employee(string n, double s) {
+        name = n;
+        salary = s;
+    }
+
+    void displaySalary() {
+        cout << "Employee Name: " << name << endl;
+        cout << "Salary: $" << salary << endl;
+    }
+};
+
+int main() {
+    Employee emp("Alice", 55000);
+    emp.displaySalary();
+    return 0;
+}
